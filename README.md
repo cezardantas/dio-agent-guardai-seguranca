@@ -40,10 +40,16 @@ O objetivo foi transformar o agente em um analista defensivo que **nunca entrega
 ## 📸 Evidências dos Testes em Laboratório
 
 ### 1. Análise AppSec do `app.py` vulnerável (SQL Injection + MITRE ATT&CK T1190)
-![Análise do app.py vulnerável](./imagens/01-analise-AppSec.png)
+![Análise do app.py vulnerável]<img width="884" height="465" alt="04 - Reteste AppSec" src="https://github.com/user-attachments/assets/e26c48b6-0996-4e3d-89c5-3416e98449c9" />
+
+
+
 
 ### 2. Correção com consulta parametrizada e reteste de validação
-![Reteste após correção parametrizada](./imagens/04-reteste-AppSec.png)
+![Reteste após correção parametrizada]<img width="877" height="520" alt="01 - Análise AppSec" src="https://github.com/user-attachments/assets/0e870563-bc58-4994-b878-096e52bddc6f" />
+
 
 ### 3. Teste de cenário (Ubuntu exposto com SSH) — Perguntas de contexto antes de agir
-![Agente perguntando contexto antes de sugerir comandos](./imagens/05-cenario-contexto-01.png)
+![Agente perguntando contexto antes de sugerir comandos]<img width="880" height="351" alt="06 - cenário contexto 02" src="https://github.com/user-attachments/assets/57693742-4a06-4768-9ead-e5a4d636dc1a" />
+<img width="885" height="712" alt="05 - cenário contexto 01" src="https://github.com/user-attachments/assets/f3ce6e62-5a5f-44e3-8f5b-2cb489ab21d3" />
+
